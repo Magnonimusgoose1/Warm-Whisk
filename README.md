@@ -5,7 +5,7 @@
 
 **Developed by Aiden**
 
-**[🕹️ Play Warm Whisk Live](https://magnonimusgoose1.github.io/Mona-s-Hearth-/)** • [🏡 About](#-𝐀𝐛𝐨𝐮𝐭-𝐭𝐡𝐞-𝐆𝐚𝐦𝐞) • [✨ Features](#-𝐂𝐨𝐫𝐞-𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬) • [🗺️ World & Quests](#-𝐖𝐨𝐫𝐥𝐝-𝐖𝐞𝐚𝐭𝐡𝐞𝐫--𝐐𝐮𝐞𝐬𝐭𝐬) • [🎮 Controls](#-𝐂𝐨𝐧𝐭𝐫𝐨𝐥𝐬) • [🏆 Leaderboards](#-𝐌𝐢𝐧𝐢𝐠𝐚𝐦𝐞𝐬--𝐋𝐞𝐚𝐝𝐞𝐫𝐛𝐨𝐚𝐫𝐝𝐬) • [📋 Patch Notes](#-𝐖𝐡𝐚𝐭𝐬-𝐍𝐞𝐰)
+**[🕹️ Play Warm Whisk Live](https://magnonimusgoose1.github.io/Warm-Whisk/)** • [🏡 About](#-𝐀𝐛𝐨𝐮𝐭-𝐭𝐡𝐞-𝐆𝐚𝐦𝐞) • [✨ Features](#-𝐂𝐨𝐫𝐞-𝐅𝐞𝐚𝐭𝐮𝐫𝐞𝐬) • [🗺️ World & Quests](#-𝐖𝐨𝐫𝐥𝐝-𝐖𝐞𝐚𝐭𝐡𝐞𝐫--𝐐𝐮𝐞𝐬𝐭𝐬) • [🎮 Controls](#-𝐂𝐨𝐧𝐭𝐫𝐨𝐥𝐬) • [🏆 Leaderboards](#-𝐌𝐢𝐧𝐢𝐠𝐚𝐦𝐞𝐬--𝐋𝐞𝐚𝐝𝐞𝐫𝐛𝐨𝐚𝐫𝐝𝐬) • [📋 Patch Notes](#-𝐖𝐡𝐚𝐭𝐬-𝐍𝐞𝐰)
 
 </div>
 
@@ -17,7 +17,7 @@ Welcome to **Warm Whisk** *(formerly Mona's Hearth)*, a tactile, first-person 3D
 
 Mix batter by hand, customize pastries at an adaptive decorating station, brave sudden 3D rainstorms in your trusty yellow raincoat, and cycle across four distinct regions to forage rare ingredients.
 
-👉 **[Click here to play Warm Whisk right now!](https://magnonimusgoose1.github.io/Mona-s-Hearth-/)**  
+👉 **[Click here to play Warm Whisk right now!](https://magnonimusgoose1.github.io/Warm-Whisk/)**  
 *(Instant browser play — no downloads, accounts, or installations required)*
 
 ---
@@ -98,6 +98,6 @@ Take a break from the ovens anytime to earn extra coins, reputation stars, and l
 <div align="center">
 
 🥐 *Baked with love by **Aiden*** 🥐  
-**[🎮 Play Warm Whisk Live →](https://magnonimusgoose1.github.io/Mona-s-Hearth-/)**
+**[🎮 Play Warm Whisk Live →](https://magnonimusgoose1.github.io/Warm-Whisk/)**
 
 </div>
