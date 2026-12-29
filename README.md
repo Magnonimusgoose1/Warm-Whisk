@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🥐 ✨ 𝐖𝐚𝐫𝐦 𝐖𝐡𝐢𝐬𝐤 ✨ 🥐
-### *A Cozy First-Person 3D Bakery, Exploration & Weather-Reactive Adventure*
+### *A Cozy First-Person slice of life game*
 
 **Developed by Aiden**
 
