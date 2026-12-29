@@ -13,7 +13,7 @@
 
 ## 🏡 𝐀𝐛𝐨𝐮𝐭 𝐭𝐡𝐞 𝐆𝐚𝐦𝐞
 
-Welcome to **Warm Whisk** *(formerly Mona's Hearth)*, a tactile, first-person 3D bakery simulator set in the picturesque town of **Willow Lane**. Step into Grandma Rose’s shoes, hang your personalized parchment sign above the door, and bring the neighborhood's favorite bakery to life.
+Welcome to **Warm Whisk**, a tactile, first-person 3D bakery simulator set in the picturesque town of **Willow Lane**. Step into Grandma Rose’s shoes, hang your personalized parchment sign above the door, and bring the neighborhood's favorite bakery to life.
 
 Mix batter by hand, customize pastries at an adaptive decorating station, brave sudden 3D rainstorms in your trusty yellow raincoat, and cycle across four distinct regions to forage rare ingredients.
 
